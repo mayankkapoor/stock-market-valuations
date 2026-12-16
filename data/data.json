@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:23:52Z",
+ "generated_at": "2026-12-16T12:30:41Z",
  "panels": [
   {
    "id": "us",
@@ -642,7 +642,7 @@
      "source": "FRED Z.1 (quarterly)",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
      "value": 2.08,
@@ -685,13 +685,13 @@
      "source": "FRED Z.1 (quarterly)",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 0.14,
+     "value": 0.17,
      "unit": "pp",
      "status": "green",
-     "context": "+0.14pp spread \u2014 normal upward slope",
+     "context": "+0.17pp spread \u2014 normal upward slope",
      "spark": [
       [
        "2024-12-16",
@@ -1194,8 +1194,8 @@
        0.14
       ],
       [
-       "2026-12-14",
-       0.14
+       "2026-12-15",
+       0.17
       ]
      ],
      "id": "yieldcurve",
@@ -1204,10 +1204,10 @@
      "source": "US Treasury",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 0.297,
+     "value": 0.293,
      "unit": "",
      "status": "amber",
      "context": "88th percentile of its 10-year range",
@@ -1714,8 +1714,8 @@
        0.3084
       ],
       [
-       "2026-12-14",
-       0.2968
+       "2026-12-15",
+       0.2929
       ]
      ],
      "id": "spxm2",
@@ -1724,13 +1724,13 @@
      "source": "Yahoo + FRED M2",
      "stale": false,
      "statusLabel": "CAUTION",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 24.6,
+     "value": 25.4,
      "unit": "",
      "status": "green",
-     "context": "24.6 \u2014 normal volatility regime",
+     "context": "25.4 \u2014 normal volatility regime",
      "spark": [
       [
        "2024-12-16",
@@ -2249,8 +2249,8 @@
        26.23
       ],
       [
-       "2026-12-14",
-       24.61
+       "2026-12-15",
+       25.4
       ]
      ],
      "id": "vix",
@@ -2259,7 +2259,7 @@
      "source": "CBOE",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
      "value": 3.85,
@@ -2802,14 +2802,14 @@
      "source": "FRED / ICE BofA",
      "stale": false,
      "statusLabel": "CAUTION",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     }
    ]
   },
   {
    "id": "india",
    "title": "India",
-   "subtitle": "Nifty large/mid/small valuation vs their own 10-year history. NSE data as of 2026-12-15.",
+   "subtitle": "Nifty large/mid/small valuation vs their own 10-year history. NSE data as of 2026-12-16.",
    "summary": {
     "red": 0,
     "amber": 0,
@@ -2819,11 +2819,11 @@
    },
    "indicators": [
     {
-     "value": 21.1,
+     "value": 20.91,
      "unit": "\u00d7",
      "status": "green",
-     "context": "21.1\u00d7 \u2014 30th percentile since the 2021 EPS-methodology change",
-     "percentile": 30,
+     "context": "20.91\u00d7 \u2014 22nd percentile since the 2021 EPS-methodology change",
+     "percentile": 22,
      "spark": [
       [
        "2025-01-01",
@@ -3344,6 +3344,10 @@
       [
        "2026-12-15",
        21.1
+      ],
+      [
+       "2026-12-16",
+       20.91
       ]
      ],
      "id": "nifty_pe",
@@ -3352,14 +3356,14 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 3.18,
+     "value": 3.15,
      "unit": "\u00d7",
      "status": "green",
-     "context": "3.18\u00d7 \u2014 13th percentile of 10-year range",
-     "percentile": 13,
+     "context": "3.15\u00d7 \u2014 12th percentile of 10-year range",
+     "percentile": 12,
      "spark": [
       [
        "2025-01-01",
@@ -3880,6 +3884,10 @@
       [
        "2026-12-15",
        3.18
+      ],
+      [
+       "2026-12-16",
+       3.15
       ]
      ],
      "id": "nifty_pb",
@@ -3888,13 +3896,13 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 34.3,
+     "value": 34.5,
      "unit": "%",
      "status": "green",
-     "context": "Midcap P/E 28.34\u00d7 vs Nifty 21.1\u00d7 (+34%) \u2014 42nd percentile",
+     "context": "Midcap P/E 28.13\u00d7 vs Nifty 20.91\u00d7 (+34%) \u2014 42nd percentile",
      "percentile": 42,
      "spark": [
       [
@@ -4416,6 +4424,10 @@
       [
        "2026-12-15",
        34.3128
+      ],
+      [
+       "2026-12-16",
+       34.5289
       ]
      ],
      "id": "midcap_prem",
@@ -4424,13 +4436,13 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 54.3,
+     "value": 54.9,
      "unit": "%",
      "status": "green",
-     "context": "Smallcap P/E 32.56\u00d7 vs Nifty 21.1\u00d7 (+54%) \u2014 68th percentile",
+     "context": "Smallcap P/E 32.38\u00d7 vs Nifty 20.91\u00d7 (+55%) \u2014 68th percentile",
      "percentile": 68,
      "spark": [
       [
@@ -4952,6 +4964,10 @@
       [
        "2026-12-15",
        54.3128
+      ],
+      [
+       "2026-12-16",
+       54.8541
       ]
      ],
      "id": "smallcap_prem",
@@ -4960,13 +4976,13 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 1.32,
+     "value": 1.33,
      "unit": "%",
      "status": "green",
-     "context": "1.32% \u2014 72nd percentile (low yield = expensive)",
+     "context": "1.33% \u2014 72nd percentile (low yield = expensive)",
      "percentile": 72,
      "spark": [
       [
@@ -5488,6 +5504,10 @@
       [
        "2026-12-15",
        1.32
+      ],
+      [
+       "2026-12-16",
+       1.33
       ]
      ],
      "id": "nifty_dy",
@@ -5496,7 +5516,7 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     }
    ]
   },
@@ -5513,10 +5533,10 @@
    },
    "indicators": [
     {
-     "value": 36.13,
+     "value": 36.14,
      "unit": "%",
      "status": "red",
-     "context": "36.13% of the index in 10 stocks \u2014 dot-com peak was ~27%",
+     "context": "36.14% of the index in 10 stocks \u2014 dot-com peak was ~27%",
      "spark": [
       [
        "2026-07-04",
@@ -6173,6 +6193,10 @@
       [
        "2026-12-15",
        36.13
+      ],
+      [
+       "2026-12-16",
+       36.14
       ]
      ],
      "id": "top10",
@@ -6181,14 +6205,14 @@
      "source": "SlickCharts",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 3.716,
+     "value": 3.732,
      "unit": "",
      "status": "red",
-     "context": "93rd percentile of 10-year range",
-     "percentile": 93,
+     "context": "94th percentile of 10-year range",
+     "percentile": 94,
      "spark": [
       [
        "2024-12-16",
@@ -6691,8 +6715,8 @@
        3.6997
       ],
       [
-       "2026-12-14",
-       3.7156
+       "2026-12-15",
+       3.7323
       ]
      ],
      "id": "ndxspx",
@@ -6701,13 +6725,13 @@
      "source": "Yahoo Finance",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 36.7,
+     "value": 36.5,
      "unit": "\u00d7",
      "status": "red",
-     "context": "36.7\u00d7 trailing (10y median ~25\u00d7)",
+     "context": "36.5\u00d7 trailing (10y median ~25\u00d7)",
      "spark": [
       [
        "2026-07-04",
@@ -7364,6 +7388,10 @@
       [
        "2026-12-15",
        36.7
+      ],
+      [
+       "2026-12-16",
+       36.5
       ]
      ],
      "id": "aapl_pe",
@@ -7372,7 +7400,7 @@
      "source": "Yahoo / stockanalysis.com",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     }
    ]
   },
@@ -7382,18 +7410,18 @@
    "subtitle": "What the options market is pricing \u2014 complacency, positioning and regime signals for FnO.",
    "summary": {
     "red": 0,
-    "amber": 2,
-    "green": 2,
+    "amber": 1,
+    "green": 3,
     "na": 0,
-    "verdict": "Mixed signals: froth building, watch closely"
+    "verdict": "No broad froth by these measures"
    },
    "indicators": [
     {
-     "value": 14.2,
+     "value": 14.6,
      "unit": "",
      "status": "green",
-     "context": "14.2 \u2014 normal regime (43rd percentile of 10y)",
-     "percentile": 43,
+     "context": "14.6 \u2014 normal regime (47th percentile of 10y)",
+     "percentile": 47,
      "spark": [
       [
        "2025-01-01",
@@ -7914,6 +7942,10 @@
       [
        "2026-12-15",
        14.25
+      ],
+      [
+       "2026-12-16",
+       14.58
       ]
      ],
      "id": "indiavix",
@@ -7922,7 +7954,7 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
      "value": 0.888,
@@ -8385,13 +8417,13 @@
      "source": "NSE F&O bhavcopy",
      "stale": false,
      "statusLabel": "CAUTION",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 0.982,
+     "value": 0.983,
      "unit": "",
      "status": "green",
-     "context": "0.982 \u2014 normal term structure",
+     "context": "0.983 \u2014 normal term structure",
      "spark": [
       [
        "2024-12-16",
@@ -8894,8 +8926,8 @@
        0.939
       ],
       [
-       "2026-12-14",
-       0.982
+       "2026-12-15",
+       0.983
       ]
      ],
      "id": "vixterm",
@@ -8904,13 +8936,13 @@
      "source": "CBOE",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-15T20:23:52Z"
+     "updated": "2026-12-16T12:30:41Z"
     },
     {
-     "value": 143.6,
+     "value": 135.6,
      "unit": "",
-     "status": "amber",
-     "context": "143.6 \u2014 elevated demand for crash hedges",
+     "status": "green",
+     "context": "135.6 \u2014 normal tail pricing",
      "spark": [
       [
        "2024-12-16",
@@ -9413,8 +9445,8 @@
        137.02
       ],
       [
-       "2026-12-14",
-       143.61
+       "2026-12-15",
+       135.63
       ]
      ],
      "id": "skew",
@@ -9422,8 +9454,8 @@
      "explainer": "Prices of far out-of-the-money S&P puts vs at-the-money. High SKEW with low VIX = smart money quietly paying up for crash insurance while the surface looks calm.",
      "source": "CBOE",
      "stale": false,
-     "statusLabel": "CAUTION",
-     "updated": "2026-12-15T20:23:52Z"
+     "statusLabel": "NORMAL",
+     "updated": "2026-12-16T12:30:41Z"
     }
    ]
   }
