@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:43:57Z",
+ "generated_at": "2026-12-26T07:21:42Z",
  "panels": [
   {
    "id": "us",
@@ -642,7 +642,7 @@
      "source": "FRED Z.1 (quarterly)",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 2.08,
@@ -685,7 +685,7 @@
      "source": "FRED Z.1 (quarterly)",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 0.19,
@@ -1204,14 +1204,14 @@
      "source": "US Treasury",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
-     "value": 0.312,
+     "value": 0.315,
      "unit": "",
      "status": "red",
-     "context": "94th percentile of its 10-year range",
-     "percentile": 94,
+     "context": "95th percentile of its 10-year range",
+     "percentile": 95,
      "spark": [
       [
        "2024-12-26",
@@ -1714,8 +1714,8 @@
        0.3091
       ],
       [
-       "2026-12-23",
-       0.3123
+       "2026-12-24",
+       0.3146
       ]
      ],
      "id": "spxm2",
@@ -1724,7 +1724,7 @@
      "source": "Yahoo + FRED M2",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 14.8,
@@ -2259,7 +2259,7 @@
      "source": "CBOE",
      "stale": false,
      "statusLabel": "CAUTION",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 3.55,
@@ -2802,7 +2802,7 @@
      "source": "FRED / ICE BofA",
      "stale": false,
      "statusLabel": "CAUTION",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     }
    ]
   },
@@ -3380,7 +3380,7 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 3.1,
@@ -3944,7 +3944,7 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 34.4,
@@ -4508,7 +4508,7 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 56.7,
@@ -5072,7 +5072,7 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 1.35,
@@ -5636,7 +5636,7 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "NORMAL",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     }
    ]
   },
@@ -6353,6 +6353,10 @@
       [
        "2026-12-25",
        36.9
+      ],
+      [
+       "2026-12-26",
+       36.9
       ]
      ],
      "id": "top10",
@@ -6361,7 +6365,7 @@
      "source": "SlickCharts",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 3.795,
@@ -6881,7 +6885,7 @@
      "source": "Yahoo Finance",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 38.5,
@@ -7584,6 +7588,10 @@
       [
        "2026-12-25",
        38.5
+      ],
+      [
+       "2026-12-26",
+       38.5
       ]
      ],
      "id": "aapl_pe",
@@ -7592,7 +7600,7 @@
      "source": "Yahoo / stockanalysis.com",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     }
    ]
   },
@@ -8170,7 +8178,7 @@
      "source": "NSE indices archive",
      "stale": false,
      "statusLabel": "CAUTION",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 0.738,
@@ -8661,7 +8669,7 @@
      "source": "NSE F&O bhavcopy",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 0.792,
@@ -9180,7 +9188,7 @@
      "source": "CBOE",
      "stale": false,
      "statusLabel": "STRETCHED",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     },
     {
      "value": 152.4,
@@ -9699,7 +9707,7 @@
      "source": "CBOE",
      "stale": false,
      "statusLabel": "CAUTION",
-     "updated": "2026-12-25T07:43:57Z"
+     "updated": "2026-12-26T07:21:42Z"
     }
    ]
   }
